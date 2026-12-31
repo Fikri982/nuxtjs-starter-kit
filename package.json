@@ -1,0 +1,45 @@
+{
+  "name": "nuxt-starter-kit",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "biome check",
+    "check:write": "biome check --write",
+    "format": "biome format --write",
+    "typecheck": "nuxt prepare && vue-tsc --noEmit",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@nuxtjs/color-mode": "^4.2.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-vue-next": "^1.0.0",
+    "nuxt": "^4.7.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "tw-animate-css": "^1.5.0",
+    "typescript": "^5",
+    "vue-tsc": "^3.4.5"
+  },
+  "lint-staged": {
+    "*.{js,ts,vue,json,css,md}": [
+      "biome check --write --no-errors-on-unmatched"
+    ]
+  }
+}
